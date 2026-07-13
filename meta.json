@@ -1,0 +1,21 @@
+{
+  "num": 7,
+  "title": "AI Rock-Paper-Scissors",
+  "concept": "Real-time gesture prediction",
+  "summary": "Play rock-paper-scissors against the computer using gesture labels.",
+  "kind": "game_gesture",
+  "labels": [
+    "rock",
+    "paper",
+    "scissors"
+  ],
+  "demo_map": {
+    "rock": "ROCK",
+    "paper": "PAPER",
+    "scissors": "SCISSORS"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
